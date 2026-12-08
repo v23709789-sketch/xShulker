@@ -1,0 +1,56 @@
+sounds:
+  open: "BLOCK_SHULKER_BOX_OPEN"
+  close: "BLOCK_SHULKER_BOX_CLOSE"
+  pickup: "ENTITY_ITEM_PICKUP"
+
+settings:
+  shulker-name-format: "{shulker_name}"
+  # Режим открытия шалкера
+  # smart  - умный режим: открывает шалкер при нажатии ПКМ,
+  #          если действие не должно привести к обычной установке шалкера.
+  #          Если игрок целится в подходящее место для установки,
+  #          шалкер будет установлен.
+  #
+  # always - всегда открывает шалкер по ПКМ, даже если игрок
+  #          нажимает по блоку. Установка шалкера через ПКМ отключается.
+  #
+  # place  - шалкер устанавливается по ПКМ, открытие через ПКМ отключается.
+  open-method: "smart"
+  smart-placement: true
+
+  auto-collect:
+    enabled: true
+    check-interval: 20
+    max-distance: 1.5
+    only-when-inventory-full: true
+    blacklist:
+      - bedrock
+      - barrier
+      - spawner
+      - command_block
+      - structure_block
+      - jigsaw
+      - shulker_box
+      - white_shulker_box
+      - orange_shulker_box
+      - magenta_shulker_box
+      - light_blue_shulker_box
+      - yellow_shulker_box
+      - lime_shulker_box
+      - pink_shulker_box
+      - gray_shulker_box
+      - light_gray_shulker_box
+      - cyan_shulker_box
+      - purple_shulker_box
+      - blue_shulker_box
+      - brown_shulker_box
+      - green_shulker_box
+      - red_shulker_box
+      - black_shulker_box
+    priority-items:
+      - diamond
+      - netherite_scrap
+      - netherite_ingot
+      - emerald
+      - gold_ingot
+      - iron_ingot
