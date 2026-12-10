@@ -1,0 +1,17 @@
+name: xShulker
+main: me.xshulker.xShulker
+version: 1.1
+api-version: "1.16"
+author: CrazyX
+commands:
+  xshulker:
+    description: Команды плагина и права
+    usage: /xshulker reload
+    permission: xshulker.reload
+permissions:
+  xshulker.reload:
+    default: op
+  xshulker.use:
+    default: true
+  xshulker.place:
+    default: true
